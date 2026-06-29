@@ -6,7 +6,7 @@ import {
 } from '@/lib/firestore'
 import type { Pertandingan, Peserta, Kategori, Format } from '@/lib/types'
 import toast from 'react-hot-toast'
-import { Plus, CheckCircle, PlusCircle, Trash2 } from 'lucide-react'
+import { Plus, Check, PlusCircle, Trash2 } from 'lucide-react'
 
 const KATEGORI_LIST: Kategori[] = [
   'Tunggal Putra', 'Tunggal Putri', 'Ganda Putra',

@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import { hashPassword, PASSWORD_HASH, setLoggedIn, ADMIN_NAME } from '@/lib/auth'
-import { Eye, EyeOff, Lock, TableTennis } from 'lucide-react'
+import { Eye, EyeOff, Lock } from 'lucide-react'
 import toast from 'react-hot-toast'
 
 export default function LoginPage({ onLogin }: { onLogin: () => void }) {
@@ -44,7 +44,7 @@ export default function LoginPage({ onLogin }: { onLogin: () => void }) {
         {/* Logo */}
         <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-navy-800 border border-white/10 mb-4">
-            <span className="text-2xl">🏓</span>
+            <span className="text-2xl">PP</span>
           </div>
           <h1 className="text-2xl font-semibold text-white">
             Ping<span className="text-gold">Pro</span>

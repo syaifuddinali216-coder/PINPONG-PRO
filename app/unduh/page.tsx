@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import { subscribePertandingan, subscribePeserta } from '@/lib/firestore'
 import { exportHasilPertandingan, exportDaftarPeserta } from '@/lib/excel'
 import type { Pertandingan, Peserta, Kategori } from '@/lib/types'
-import { FileSpreadsheet, Medal, List, Users } from 'lucide-react'
+import { Table, Award, List, Users, Download } from 'lucide-react'
 
 const KATEGORI_LIST: Kategori[] = [
   'Tunggal Putra', 'Tunggal Putri', 'Ganda Putra',
@@ -27,7 +27,7 @@ export default function UnduhPage() {
 
   const options = [
     {
-      icon: FileSpreadsheet,
+      icon: Table,
       title: 'Hasil lengkap pertandingan',
       desc: 'Semua pertandingan selesai beserta skor tiap game dan pemenang',
       count: `${selesai.length} pertandingan`,
@@ -35,7 +35,7 @@ export default function UnduhPage() {
       color: 'text-blue-400',
     },
     {
-      icon: Medal,
+      icon: Award,
       title: 'Juara & runner-up',
       desc: 'Rekap juara 1, 2, dan 3 per kategori dari babak final',
       count: `${KATEGORI_LIST.length} kategori`,
@@ -97,7 +97,7 @@ export default function UnduhPage() {
                 <p className={`text-xs mt-2 font-medium ${opt.color}`}>{opt.count}</p>
               </div>
               <div className="text-white/20 group-hover:text-gold/60 transition-colors mt-0.5">
-                <FileSpreadsheet size={16} />
+              <Download size={16} />
               </div>
             </div>
           </button>
