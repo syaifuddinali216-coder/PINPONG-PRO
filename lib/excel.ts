@@ -34,7 +34,7 @@ export function exportHasilPertandingan(
   XLSX.utils.book_append_sheet(wb, ws, 'Hasil Pertandingan')
 
   // Sheet rekap juara per kategori
-  const kategoriList = [...new Set(data.map(p => p.kategori))]
+  const kategoriList = Array.from(new Set(data.map(p => p.kategori)))
   const rekap = kategoriList.map(kat => {
     const final = data.find(p => p.kategori === kat && p.babak === 'Final')
     const semiFinal = data.filter(p => p.kategori === kat && p.babak === 'Semi Final')
